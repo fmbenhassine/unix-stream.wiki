@@ -1,4 +1,4 @@
-# Compact
+# compact
 
 #### Synopsis
 
