@@ -1,4 +1,4 @@
-# Uniq
+# uniq
 
 #### Synopsis
 
