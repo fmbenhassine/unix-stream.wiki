@@ -1,4 +1,4 @@
-# Dos2Unix
+# dos2unix
 
 #### Synopsis
 
