@@ -13,7 +13,7 @@ It provides a set of components that mimic most of Unix processing commands.
 
 # How to use it?
 
-You can use XSteam in two ways:
+You can use XStream in two ways:
 
 #### 1. Either unixifiy your stream and process it the unix way:
 
