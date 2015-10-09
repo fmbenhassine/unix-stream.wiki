@@ -70,4 +70,4 @@ public interface Stage<I,O> {
 ```
 
 All built-in components are implemented as filters/transformers through this interface.
-You can implement this interface to contribute your own your components.
+You can implement this interface to create your own components.
