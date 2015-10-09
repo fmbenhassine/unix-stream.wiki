@@ -1,8 +1,8 @@
-# Number Lines
+# Reverse
 
 #### Synopsis
 
-Print line numbers of a stream of Strings.
+Reverse elements in a stream.
 
 #### Parameters
 
@@ -14,12 +14,12 @@ N/A
 Stream<String> stream = Stream.of("a", "b");
 
 XStream.unixify(stream)
-   .nl()
-   .to(stdOut()); // prints "1 a", "2 b"
+   .reverse()
+   .to(stdOut()); // prints "b", "a"
 
 // Or
 
 XStream.from(stream)
-   .pipe(nl())
-   .to(stdOut()); // prints "1 a", "2 b"
+   .pipe(reverse())
+   .to(stdOut()); // prints "b", "a"
 ```
