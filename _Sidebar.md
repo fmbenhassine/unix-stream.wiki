@@ -2,6 +2,8 @@
 
 * [[Getting Started|Getting Started]]
 
+* [[Creating XStreams||Creating XStreams]]
+
 * Components reference
 
   * [[Compact|Compact]]
