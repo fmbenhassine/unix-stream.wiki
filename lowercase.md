@@ -1,4 +1,4 @@
-# LowerCase
+# lowercase
 
 #### Synopsis
 
