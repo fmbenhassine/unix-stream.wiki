@@ -1,4 +1,4 @@
-# UpperCase
+# uppercase
 
 #### Synopsis
 
