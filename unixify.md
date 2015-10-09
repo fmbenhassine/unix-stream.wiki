@@ -1,4 +1,4 @@
-# Unixify
+# unixify
 
 #### Synopsis
 
