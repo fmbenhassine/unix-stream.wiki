@@ -1,5 +1,4 @@
-# WordCount
-
+# wc
 #### Synopsis
 
 Count words or lines in a stream.
