@@ -2,7 +2,7 @@
 
 #### Synopsis
 
-Trims a String by removing trailing white spaces.
+Trims a String by removing *trailing* white spaces.
 
 #### Parameters
 
@@ -11,8 +11,15 @@ N/A
 #### Example
 
 ```java
-Stream<String> stream = Stream.of(" a ", "  c d  ");
-Trim trim = new Trim();
+Stream<String> stream = Stream.of(" a ", "  b c  ");
 
-trim.apply(stream).forEach(System.out::println);// prints "a", "c d"
+XStream.unixify(stream)
+   .trim()
+   .to(stdOut()); // prints "a", "b c"
+
+// Or
+
+XStream.from(stream)
+   .pipe(dos2unix())
+   .to(stdOut()); // prints "a", "b c"
 ```
