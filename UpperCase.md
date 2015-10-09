@@ -2,7 +2,7 @@
 
 #### Synopsis
 
-Transforms a String to uppercase.
+Transforms a String to upper case.
 
 #### Parameters
 
@@ -12,6 +12,13 @@ N/A
 
 ```java
 Stream<String> stream = Stream.of("a", "B");
-UpperCase upperCase = new UpperCase();
 
-upperCase.apply(stream).forEach(System.out::println);// prints "A", "B"
+XStream.unixify(stream)
+   .uppercase()
+   .to(stdOut()); // prints "A", "B"
+
+// Or
+
+XStream.from(stream)
+   .pipe(uppercase())
+   .to(stdOut()); // prints "A", "B"
