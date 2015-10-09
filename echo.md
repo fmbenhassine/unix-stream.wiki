@@ -1,4 +1,4 @@
-# Echo
+# echo
 
 #### Synopsis
 
