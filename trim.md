@@ -1,4 +1,4 @@
-# Trim
+# trim
 
 #### Synopsis
 
