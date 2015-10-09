@@ -1,4 +1,4 @@
-# Cut
+# cut
 
 #### Synopsis
 
