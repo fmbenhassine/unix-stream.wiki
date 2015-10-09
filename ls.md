@@ -8,8 +8,8 @@ Create an XStream with file names of a given directory.
 
 ```java
 // Create an XStream with file names of the current directory
-XStream.ls();
+XStream<String> filesInCurrentDirectory = XStream.ls();
 
 // Create an XStream with file names of the "/home/benas" directory
-XStream.ls("/home/benas");
+XStream<String> filesInHomeDirectory = XStream.ls("/home/benas");
 ```
