@@ -8,6 +8,7 @@
   * [[Cut|Cut]]
   * [[Dos2Unix|Dos2Unix]]
   * [[Expand|Expand]]
+  * [[Exclude|Exclude]]
   * [[Fold|Fold]]
   * [[Grep|Grep]]
   * [[Head|Head]]
