@@ -12,8 +12,15 @@ N/A
 
 ```java
 Stream<String> stream = Stream.of("a  b", "c\td");
-Compact compact = new Compact();
 
-compact.apply(stream).forEach(System.out::println);// prints "ab", "cd"
+XStream.unixify(stream)
+   .compact()
+   .to(stdOut()); // prints "ab", "cd"
+
+// Or
+
+XStream.from(stream)
+   .pipe(compact())
+   .to(stdOut()); // prints "ab", "cd"
 ```
 
