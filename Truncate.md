@@ -1,0 +1,27 @@
+# Truncate
+
+#### Synopsis
+
+Truncates a String to a limited size.
+
+#### Parameters
+
+| Name       | Type   | Mandatory | Default  |
+|:-----------|:------ |:--------- |:---------|
+| size       | int    | Yes       |   N/A    |
+
+#### Example
+
+```java
+Stream<String> stream = Stream.of("abc", "def");
+
+XStream.unixify(stream)
+   .trunc(2)
+   .to(stdOut()); // prints "ab", "de"
+
+// Or
+
+XStream.from(stream)
+   .pipe(trunc(2))
+   .to(stdOut()); // prints "ab", "de"
+```
