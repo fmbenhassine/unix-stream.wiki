@@ -12,6 +12,13 @@ N/A
 
 ```java
 Stream<String> stream = Stream.of("A", "b");
-LowerCase lowerCase = new LowerCase();
 
-lowerCase.apply(stream).forEach(System.out::println);// prints "a", "b"
+XStream.unixify(stream)
+   .lowercase()
+   .to(stdOut()); // prints "a", "b"
+
+// Or
+
+XStream.from(stream)
+   .pipe(lowercase())
+   .to(stdOut()); // prints "a", "b"
