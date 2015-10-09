@@ -2,7 +2,7 @@
 
 #### Synopsis
 
-Compacts a String by removing white spaces.
+Compacts a String by removing all white spaces and tabs.
 
 #### Parameters
 
