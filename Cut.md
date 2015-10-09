@@ -15,7 +15,14 @@ Splits a String by a delimiter and extract fields.
 
 ```java
 Stream<String> stream = Stream.of("a;b", "c;d");
-Cut cut = new Cut(";",2);
 
-cut.apply(stream).forEach(System.out::println);// prints "b", "d"
+XStream.unixify(stream)
+   .cut(";",2)
+   .to(stdOut()); // prints "b", "d"
+
+// Or
+
+XStream.from(stream)
+   .pipe(cut(";",2))
+   .to(stdOut()); // prints "b", "d"
 ```
