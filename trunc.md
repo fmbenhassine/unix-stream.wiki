@@ -1,4 +1,4 @@
-# Truncate
+# trunc
 
 #### Synopsis
 
