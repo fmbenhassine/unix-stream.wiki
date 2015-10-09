@@ -1,4 +1,4 @@
-# Expand
+# expand
 
 #### Synopsis
 
