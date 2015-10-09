@@ -1,4 +1,4 @@
-# Stringify
+# str
 
 #### Synopsis
 
