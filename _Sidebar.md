@@ -2,7 +2,16 @@
 
 * [[Getting Started|Getting Started]]
 
-* [[Creating XStreams||Creating XStreams]]
+* Creating XStreams
+
+  * [[cat|cat]]
+  * [[concat|concat]]
+  * [[date|date]]
+  * [[echo|echo]]
+  * [[from|from]]
+  * [[ls|ls]]
+  * [[pwd|pwd]]
+  * [[unixify|unixify]]
 
 * Components reference
 
