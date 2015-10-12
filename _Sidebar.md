@@ -36,3 +36,5 @@
   * [[uniq|uniq]]
   * [[uppercase|uppercase]]
   * [[wc|wc]]
+
+* [[Performance considerations|Performance considerations]]
