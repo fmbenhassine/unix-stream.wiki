@@ -1,8 +1,10 @@
-##### Synopsis
+# Cat
+
+#### Synopsis
 
 Create a XStream from the standard input or a file.
 
-##### Example
+#### Example
 
 ```java
 // create an infinite XStream from the standard input
