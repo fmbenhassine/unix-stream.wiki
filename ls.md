@@ -2,14 +2,14 @@
 
 #### Synopsis
 
-Create an XStream with file names of a given directory.
+Create a UStream with file names of a given directory.
 
 #### Example
 
 ```java
-// Create an XStream with file names of the current directory
-XStream<String> filesInCurrentDirectory = XStream.ls();
+// Create a UStream with file names of the current directory
+UStream<String> filesInCurrentDirectory = UStream.ls();
 
-// Create an XStream with file names of the "/home/benas" directory
-XStream<String> filesInHomeDirectory = XStream.ls("/home/benas");
+// Create a UStream with file names of the "/home/benas" directory
+UStream<String> filesInHomeDirectory = UStream.ls("/home/benas");
 ```
