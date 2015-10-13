@@ -4,6 +4,8 @@
 
 Sorts a stream in the natural order of its elements.
 
+This is an alias for [sorted](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#sorted--).
+
 #### Parameters
 
 N/A
@@ -13,13 +15,13 @@ N/A
 ```java
 Stream<String> stream = Stream.of("b", "a", "c");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .sort()
    .to(stdOut()); // prints "a", "b", "c"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(sort())
    .to(stdOut()); // prints "a", "b", "c"
 ```
