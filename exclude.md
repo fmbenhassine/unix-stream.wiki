@@ -15,13 +15,13 @@ Exclude elements matching a predicate from a stream.
 ```java
 Stream<String> stream = Stream.of("a", "b");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .exclude(contains("a"))
    .to(stdOut()); // prints "b"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(exclude(contains("a")))
    .to(stdOut()); // prints "b"
 ```
