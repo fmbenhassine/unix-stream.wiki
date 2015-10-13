@@ -2,7 +2,7 @@
 
 * [[Getting Started|Getting Started]]
 
-* Creating XStreams
+* Creating UStreams
 
   * [[cat|cat]]
   * [[concat|concat]]
