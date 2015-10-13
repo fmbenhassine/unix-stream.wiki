@@ -13,13 +13,13 @@ N/A
 ```java
 Stream<String> stream = Stream.of("a", "b");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .nl()
    .to(stdOut()); // prints "1 a", "2 b"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(nl())
    .to(stdOut()); // prints "1 a", "2 b"
 ```
