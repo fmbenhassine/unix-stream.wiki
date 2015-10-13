@@ -15,13 +15,13 @@ Keeps the X last elements from a stream.
 ```java
 Stream<String> stream = Stream.of("a", "b");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .tail(1)
    .to(stdOut()); // prints "b"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(tail(1))
    .to(stdOut()); // prints "b"
 ```
