@@ -4,6 +4,8 @@
 
 Exclude elements matching a predicate from a stream.
 
+This is the opposite behaviour of [filter](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html#filter-java.util.function.Predicate-).
+
 #### Parameters
 
 | Name       | Type      | Mandatory | Default  |
