@@ -2,11 +2,11 @@
 
 #### Synopsis
 
-Create a XStream with the absolute path of the current directory.
+Create a UStream with the absolute path of the current directory.
 
 #### Example
 
 ```java
-XStream.pwd()
+UStream.pwd()
        .to(stdOut()); //prints for example : /home/benas
 ```
