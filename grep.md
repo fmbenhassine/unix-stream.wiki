@@ -15,13 +15,13 @@ Keeps elements containing a given pattern in a stream of Strings.
 ```java
 Stream<String> stream = Stream.of("a", "ab", "bc");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .grep("a")
    .to(stdOut()); // prints "a", "ab"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(grep("a"))
    .to(stdOut()); // prints "a", "ab"
 ```
