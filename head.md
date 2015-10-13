@@ -15,13 +15,13 @@ Keeps the X first elements from a stream.
 ```java
 Stream<String> stream = Stream.of("a", "b");
 
-XStream.unixify(stream)
+UStream.unixify(stream)
    .head(1)
    .to(stdOut()); // prints "a"
 
 // Or
 
-XStream.from(stream)
+UStream.from(stream)
    .pipe(head(1))
    .to(stdOut()); // prints "a"
 ```
