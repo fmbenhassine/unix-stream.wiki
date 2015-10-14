@@ -1,6 +1,6 @@
 ### Prerequisite
 
-UStream requires a Java 1.8+ runtime.
+UStream requires a Java 1.8 runtime.
 
 ### Build instructions
 
