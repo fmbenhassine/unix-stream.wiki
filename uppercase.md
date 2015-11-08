@@ -13,12 +13,12 @@ N/A
 ```java
 Stream<String> stream = Stream.of("a", "B");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .uppercase()
    .to(stdOut()); // prints "A", "B"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(uppercase())
    .to(stdOut()); // prints "A", "B"
