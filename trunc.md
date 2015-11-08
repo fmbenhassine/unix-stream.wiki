@@ -15,13 +15,13 @@ Truncates a String to a limited size.
 ```java
 Stream<String> stream = Stream.of("abc", "def");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .trunc(2)
    .to(stdOut()); // prints "ab", "de"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(trunc(2))
    .to(stdOut()); // prints "ab", "de"
 ```
