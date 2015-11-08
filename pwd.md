@@ -2,11 +2,11 @@
 
 #### Synopsis
 
-Create a UStream with the absolute path of the current directory.
+Create a UnixStream with the absolute path of the current directory.
 
 #### Example
 
 ```java
-UStream.pwd()
+UnixStream.pwd()
        .to(stdOut()); //prints for example : /home/benas
 ```
