@@ -13,13 +13,13 @@ N/A
 ```java
 Stream<String> stream = Stream.of("a\r\n", "b\r\nc\r\n");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .dos2unix()
    .to(stdOut()); // prints "a\n", "b\nc\n"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(dos2unix())
    .to(stdOut()); // prints "a\n", "b\nc\n"
 ```
