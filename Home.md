@@ -1,6 +1,6 @@
-# Welcome to UStream!
+# Welcome to UnixStream!
 
-UStream (Unix Stream) is an extension of the Java 8 Stream API to process data pipelines the Unix way.
+UnixStream is an extension of the Java 8 Stream API to process data pipelines the Unix way.
 It provides a set of components that mimic Unix commands (and more).
 
 # Features
@@ -13,14 +13,14 @@ It provides a set of components that mimic Unix commands (and more).
 
 # How to use it?
 
-You can use UStream in two ways:
+You can use UnixStream in two ways:
 
 #### 1. Either unixifiy your stream and process it the unix way:
 
 ```java
 Stream<String> stream = Stream.of("foo", "bar", "bar", "baz");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
         .grep("a")
         .sort()
         .uniq()
@@ -37,7 +37,7 @@ UStream.unixify(stream)
 ```java
 // cat input.txt | grep a | sort | uniq | nl > output.txt
 
-UStream.cat("input.txt")
+UnixStream.cat("input.txt")
         .pipe(grep("a"))
         .pipe(sort())
         .pipe(uniq())
@@ -47,7 +47,7 @@ UStream.cat("input.txt")
 
 # Built-in components library
 
-UStream provides a toolbox of reusable components that mimic Unix commands (and more).
+UnixStream provides a toolbox of reusable components that mimic Unix commands (and more).
 Components are inspired by the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Mike_Gancarz:_The_UNIX_Philosophy) and are intended to be:
 
 * Small
