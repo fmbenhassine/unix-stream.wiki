@@ -14,13 +14,13 @@ Count words or lines in a stream.
 ```java
 Stream<String> stream = Stream.of("a", "b c");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .wc()
    .to(stdOut()); // prints 3
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(wc(L))
    .to(stdOut()); // prints 2
 ```
