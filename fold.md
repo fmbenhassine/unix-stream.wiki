@@ -15,7 +15,7 @@ Folds Strings with a given width in a stream of Strings.
 ```java
 Stream<String> stream = Stream.of("abc", "def");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .fold(2)
    .to(stdOut()); 
 /* prints:
@@ -27,7 +27,7 @@ f
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(fold(2))
    .to(stdOut());
 /* prints:
