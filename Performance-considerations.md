@@ -2,6 +2,6 @@ Some stateful operations of the Java 8 Stream API may require to process the ent
 
 > Stateful operations may need to process the **entire input** before producing a result. For example, one cannot produce any results from sorting a stream until one has seen all elements of the stream. As a result, under parallel computation, some pipelines containing stateful intermediate operations **may require multiple passes** on the data or **may need to buffer significant data**.
 
-This is the same case for some components provided by the UStream API like `reverse`, `tail`, and `uniq`.
+This is the same case for some components provided by the UnixStream API like `reverse`, `tail`, and `uniq`.
 
 Please refer to Javadoc of each component for more details about its type (stateful or stateless).
