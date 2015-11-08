@@ -16,13 +16,13 @@ Replaces patterns with expressions in a stream of Strings.
 ```java
 Stream<String> stream = Stream.of("a", "ab");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .tr("a", "b")
    .to(stdOut()); // prints "b", "bb"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(tr("a", "b"))
    .to(stdOut()); // prints "b", "bb"
 ```
