@@ -16,13 +16,13 @@ Splits a String by a delimiter and extract fields.
 ```java
 Stream<String> stream = Stream.of("a;b", "c;d");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .cut(";",2)
    .to(stdOut()); // prints "b", "d"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(cut(";",2))
    .to(stdOut()); // prints "b", "d"
 ```
