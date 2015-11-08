@@ -15,13 +15,13 @@ N/A
 ```java
 Stream<String> stream = Stream.of("a", "a", "b");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .uniq()
    .to(stdOut()); // prints "a", "b"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(uniq())
    .to(stdOut()); // prints "a", "b"
 ```
