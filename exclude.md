@@ -17,13 +17,13 @@ This is the opposite behaviour of [filter](https://docs.oracle.com/javase/8/docs
 ```java
 Stream<String> stream = Stream.of("a", "b");
 
-UStream.unixify(stream)
+UnixStream.unixify(stream)
    .exclude(contains("a"))
    .to(stdOut()); // prints "b"
 
 // Or
 
-UStream.from(stream)
+UnixStream.from(stream)
    .pipe(exclude(contains("a")))
    .to(stdOut()); // prints "b"
 ```
