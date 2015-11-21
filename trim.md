@@ -20,6 +20,12 @@ UnixStream.unixify(stream)
 // Or
 
 UnixStream.from(stream)
-   .pipe(dos2unix())
+   .pipe(trim())
    .to(stdOut()); // prints "a", "b c"
+
+// Or
+
+stream
+    .map(Functions.trim())
+    .forEach(System.out::println); // prints "a", "b c"
 ```

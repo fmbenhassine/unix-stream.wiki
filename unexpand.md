@@ -22,4 +22,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(unexpand())
    .to(stdOut()); // prints "a\tb", "b\t\tc"
+
+// Or
+
+stream
+    .map(Functions.unexpand())
+    .forEach(System.out::println); // prints "a\tb", "b\t\tc"
 ```

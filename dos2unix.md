@@ -22,4 +22,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(dos2unix())
    .to(stdOut()); // prints "a\n", "b\nc\n"
+
+// Or
+
+stream
+    .map(Functions.dos2unix())
+    .forEach(System.out::println); // prints "a\n", "b\nc\n"
 ```

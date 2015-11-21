@@ -24,4 +24,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(grep("a"))
    .to(stdOut()); // prints "a", "ab"
+
+// Or
+
+stream
+    .filter(Predicates.grep("a"))
+    .forEach(System.out::println); // prints "a", "ab"
 ```

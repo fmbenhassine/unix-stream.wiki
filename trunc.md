@@ -24,4 +24,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(trunc(2))
    .to(stdOut()); // prints "ab", "de"
+
+// Or
+
+stream
+    .map(Functions.trunc(2))
+    .forEach(System.out::println); // prints "ab", "de"
 ```

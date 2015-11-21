@@ -25,4 +25,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(tr("a", "b"))
    .to(stdOut()); // prints "b", "bb"
+
+// Or
+
+stream
+    .map(Functions.tr("a", "b"))
+    .forEach(System.out::println); // prints "b", "bb"
 ```

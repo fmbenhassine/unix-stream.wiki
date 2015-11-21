@@ -17,7 +17,7 @@ Stream<String> stream = Stream.of("abc", "def");
 
 UnixStream.unixify(stream)
    .fold(2)
-   .to(stdOut()); 
+   .to(stdOut());
 /* prints:
 ab
 c
@@ -30,6 +30,18 @@ f
 UnixStream.from(stream)
    .pipe(fold(2))
    .to(stdOut());
+/* prints:
+ab
+c
+de
+f
+*/
+
+// Or
+
+stream
+    .map(Functions.fold(2))
+    .forEach(System.out::println);
 /* prints:
 ab
 c

@@ -22,3 +22,9 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(uppercase())
    .to(stdOut()); // prints "A", "B"
+
+// Or
+
+stream
+   .map(Functions.uppercase())
+   .forEach(System.out::println); // prints "A", "B"
