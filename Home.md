@@ -13,7 +13,7 @@ It provides a set of components that mimic Unix commands (and more).
 
 # How to use it?
 
-You can use UnixStream in two ways:
+You can use UnixStream in 3 ways:
 
 #### 1. Either unixifiy your stream and process it the unix way:
 
@@ -43,6 +43,18 @@ UnixStream.cat("input.txt")
         .pipe(uniq())
         .pipe(nl())
         .to(file("output.txt"));
+```
+
+#### 3. Or use functions and predicates provided by UnixStream with the standard Stream API:
+
+```java
+Stream.of("1,foo", "2,bar")
+        .filter(grep("a"))
+        .map(cut(",", 2))
+        .forEach(System.out::println);
+        
+//prints:
+//bar
 ```
 
 # Built-in components library
