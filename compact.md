@@ -22,4 +22,10 @@ UnixStream.unixify(stream)
 UnixStream.from(stream)
    .pipe(compact())
    .to(stdOut()); // prints "ab", "cd"
+
+// Or
+
+stream
+  .map(Functions.compact())
+  .forEach(System.out::println); // prints "ab", "cd"
 ```
