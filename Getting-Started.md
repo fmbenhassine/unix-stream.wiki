@@ -1,6 +1,6 @@
 ### Prerequisite
 
-UnixStream requires a Java 1.8 runtime.
+UnixStream requires a Java 1.8+ runtime.
 
 ### Build instructions
 
@@ -8,7 +8,8 @@ To build UnixStream from sources, you need to have git and maven installed and s
 
 Please follow these instructions :
 
-* `$>git clone https://github.com/benas/UnixStream.git`
+* `$>git clone https://github.com/benas/unix-stream.git`
+* `$>cd unix-stream`
 * `$>mvn install`
 
 ### Maven usage
