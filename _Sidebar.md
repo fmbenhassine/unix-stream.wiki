@@ -7,9 +7,12 @@
   * [[cat|cat]]
   * [[concat|concat]]
   * [[date|date]]
+  * [[week|week]]
   * [[echo|echo]]
   * [[from|from]]
   * [[ls|ls]]
+  * [[find|find]]
+  * [[whoami|whoami]]
   * [[pwd|pwd]]
   * [[unixify|unixify]]
 
@@ -36,5 +39,6 @@
   * [[uniq|uniq]]
   * [[uppercase|uppercase]]
   * [[wc|wc]]
+  * [[rm|rm]]
 
 * [[Performance considerations|Performance considerations]]
