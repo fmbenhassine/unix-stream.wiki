@@ -20,6 +20,6 @@ In order to use UnixStream in your maven based project, add the following depend
 <dependency>
     <groupId>io.github.benas</groupId>
     <artifactId>unix-stream</artifactId>
-    <version>0.4</version>
+    <version>0.5</version>
 </dependency>
 ```
